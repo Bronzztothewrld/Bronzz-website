@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bronzz | Afrobeats Artist</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #000000, #111111);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: url(""https://i.postimg.cc/6QB53FhS/file-0000000010b872439d4ef11e5fc0256a.png") center/cover no-repeat;
+      position: relative;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+    }
+
+    .hero {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      letter-spacing: 4px;
+      color: gold;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #ddd;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .buttons a {
+      padding: 12px 24px;
+      border: 1px solid gold;
+      color: gold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .buttons a:hover {
+      background: gold;
+      color: black;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: gold;
+    }
+
+    .about {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      line-height: 1.8;
+      color: #ccc;
+    }
+
+    .music-links, .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 20px 30px;
+      border-radius: 15px;
+      border: 1px solid rgba(255,215,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: gold;
+    }
+
+    .card a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>BRONZZ</h1>
+    <p>Calm. Moody. Real Afrobeats from Ogun State, Nigeria.</p>
+    <div class="buttons">
+      <a href="https://open.spotify.com/artist/Bronzz" target="_blank">Spotify</a>
+      <a href="https://music.apple.com/fr/artist/bronzz/1148875004" target="_blank">Apple Music</a>
+      <a href="https://youtube.com/@bronzztothewrld?si=pltmSksTSiv8KP9z" target="_blank">YouTube</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Bronzz</h2>
+  <div class="about">
+    <p>
+      Bronzz creates calm, moody music that blends Afrobeats with emotion.
+      He produces, records, and masters his own songs, building each track from the ground up.
+      Always experimenting and staying versatile, his sound is simple, real, and easy to connect with.
+    </p>
+  </div>
+</section>
+
+<section id="music">
+  <h2>Music Platforms</h2>
+  <div class="music-links">
+    <div class="card"><a href="https://open.spotify.com/artist/Bronzz" target="_blank">Spotify</a></div>
+    <div class="card"><a href="https://music.apple.com/fr/artist/bronzz/1148875004" target="_blank">Apple Music</a></div>
+    <div class="card"><a href="https://audiomack.com/bronzz-696114465f6fb" target="_blank">Audiomack</a></div>
+    <div class="card"><a href="https://on.soundcloud.com/4JvS5QinHynE1D26B0" target="_blank">SoundCloud</a></div>
+    <div class="card"><a href="https://youtube.com/@bronzztothewrld?si=pltmSksTSiv8KP9z" target="_blank">YouTube</a></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Booking</h2>
+  <div class="contact-links">
+    <div class="card"><a href="https://instagram.com/bronzztothewrld" target="_blank">Instagram</a></div>
+    <div class="card"><a href="https://tiktok.com/@ayodele_ayoola" target="_blank">TikTok</a></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bronzz. Built for the world.</p>
+</footer>
+
+</body>
+</html>
